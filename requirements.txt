@@ -1,0 +1,16 @@
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+scipy>=1.10
+opencv-python-headless>=4.8
+pillow>=10.0
+matplotlib>=3.7
+pyyaml>=6.0
+requests>=2.28
+segmentation-models-pytorch>=0.3.3
+SimpleITK>=2.2
+pytest>=7.0
+
+# Optional, CUDA only: the fused selective-scan kernel used for the paper's runs.
+# Without it every Mamba layer runs as plain PyTorch (src/models/mamba.py), slower but the same maths.
+#   pip install mamba-ssm causal-conv1d --no-build-isolation
